@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PredX 周报汇报看板</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Weekly Operations Report</p>
+        <h1>PredX 产品与内容运营周报看板</h1>
+        <p class="subtitle">汇报周期：2026/05/04 - 2026/05/10 · 面向本周目标、上周复盘、关键产品思考与下周计划</p>
+      </div>
+      <div class="hero-actions">
+        <button class="icon-button" type="button" title="打印 / 导出 PDF" onclick="window.print()">
+          <span>⎙</span>
+        </button>
+        <a class="button" href="#tasks">查看目标任务</a>
+      </div>
+    </header>
+
+    <section class="dashboard-section data-section" id="data">
+      <div class="section-titlebar">
+        <div class="section-index">01</div>
+        <div>
+          <p class="section-kicker">Product Data</p>
+          <h2>产品数据展示</h2>
+          <p>围绕用户规模、访问质量、来源结构和关键埋点缺口，先判断产品当前增长与转化基础。</p>
+        </div>
+      </div>
+
+      <section class="north-star">
+        <div class="north-copy">
+          <p class="section-kicker">核心判断</p>
+          <h2>产品不能只做新闻聚合，而要帮助用户从信息中发现交易机会。</h2>
+          <p>本周产品与运营应围绕两条主线推进：帮用户找到有交易价值的信息，帮用户发现可以赚钱的交易机会。</p>
+        </div>
+        <div class="north-metrics">
+          <div>
+            <span>7 日活跃用户</span>
+            <strong>124</strong>
+            <em class="up">↑ 87.9%</em>
+          </div>
+          <div>
+            <span>30 日活跃用户</span>
+            <strong>187</strong>
+            <em>当前周期</em>
+          </div>
+          <div>
+            <span>平均参与时长</span>
+            <strong>5 分 15 秒</strong>
+            <em>单活跃用户</em>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid metrics-grid" aria-label="产品数据">
+        <article class="card metric-card accent-blue">
+          <span>活跃使用者</span>
+          <strong>124</strong>
+          <small class="up">↑ 87.9% · 过去 7 天</small>
+        </article>
+        <article class="card metric-card">
+          <span>事件计数</span>
+          <strong>2,562</strong>
+          <small class="up">↑ 58.4% · 过去 7 天</small>
+        </article>
+        <article class="card metric-card">
+          <span>新使用者人数</span>
+          <strong>110</strong>
+          <small class="up">↑ 96.4% · 过去 7 天</small>
+        </article>
+        <article class="card metric-card">
+          <span>重要活动</span>
+          <strong>0</strong>
+          <small>暂无 GA 标记事件</small>
+        </article>
+      </section>
+
+      <section class="grid two-col">
+        <article class="card chart-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">Trend</p>
+              <h2>用户增长趋势</h2>
+            </div>
+            <span class="status ok">持续增长</span>
+          </div>
+          <svg class="line-chart" viewBox="0 0 720 300" role="img" aria-label="30日与7日活跃用户趋势">
+            <line x1="56" y1="242" x2="680" y2="242" />
+            <line x1="56" y1="188" x2="680" y2="188" />
+            <line x1="56" y1="134" x2="680" y2="134" />
+            <line x1="56" y1="80" x2="680" y2="80" />
+            <polyline class="line blue" points="58,236 170,236 240,230 300,176 350,170 438,168 516,160 594,70 662,58" />
+            <polyline class="line green" points="58,236 170,236 240,218 300,176 350,186 438,178 516,196 594,112 662,92" />
+            <polyline class="line orange" points="58,236 170,236 240,218 300,178 350,238 438,232 516,226 594,142 662,214" />
+            <circle class="dot blue-fill" cx="662" cy="58" r="7" />
+            <circle class="dot green-fill" cx="662" cy="92" r="7" />
+            <circle class="dot orange-fill" cx="662" cy="214" r="7" />
+            <text x="52" y="272">4/13</text>
+            <text x="278" y="272">4/26</text>
+            <text x="492" y="272">5/03</text>
+            <text x="644" y="272">5/10</text>
+            <text x="690" y="62">187</text>
+            <text x="690" y="96">124</text>
+            <text x="690" y="218">9</text>
+          </svg>
+          <div class="legend">
+            <span><i class="blue-fill"></i>30 日活跃 187</span>
+            <span><i class="green-fill"></i>7 日活跃 124</span>
+            <span><i class="orange-fill"></i>1 日活跃 9</span>
+          </div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">Acquisition</p>
+              <h2>新用户主要来源</h2>
+            </div>
+            <span class="status warn">Direct 占比高</span>
+          </div>
+          <div class="bar-list">
+            <div class="bar-row"><span>Direct</span><b style="width:78%">157</b></div>
+            <div class="bar-row"><span>Organic Social</span><b style="width:12%">25</b></div>
+            <div class="bar-row"><span>Organic Search</span><b style="width:2%">3</b></div>
+            <div class="bar-row"><span>Referral</span><b style="width:2%">3</b></div>
+          </div>
+          <div class="insight-list compact">
+            <p><strong>提示：</strong>直接访问占比高，说明社媒、搜索与外部社区承接链路仍有提升空间。</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid three-col">
+        <article class="card list-card">
+          <h2>页面与事件</h2>
+          <dl class="rank-list">
+            <div><dt>PredX 页面浏览</dt><dd>2,428</dd></div>
+            <div><dt>404 页面</dt><dd>4</dd></div>
+            <div><dt>page_view</dt><dd>2,454</dd></div>
+            <div><dt>user_engagement</dt><dd>1,050</dd></div>
+            <div><dt>scroll</dt><dd>541</dd></div>
+            <div><dt>session_start</dt><dd>469</dd></div>
+          </dl>
+        </article>
+        <article class="card list-card">
+          <h2>地域与留存</h2>
+          <dl class="rank-list">
+            <div><dt>United States</dt><dd>97</dd></div>
+            <div><dt>7 日活跃</dt><dd>124</dd></div>
+            <div><dt>30 日活跃</dt><dd>187</dd></div>
+            <div><dt>新用户</dt><dd>188</dd></div>
+          </dl>
+        </article>
+        <article class="card list-card">
+          <h2>数据解读</h2>
+          <ul class="check-list">
+            <li>新增用户与活跃用户同步提升，本周增长势能较明显。</li>
+            <li>来源结构集中在 Direct，需要继续强化内容分发和外部社区入口。</li>
+            <li>当前重要活动为 0，说明关键交易行为埋点仍需尽快落地。</li>
+          </ul>
+        </article>
+      </section>
+    </section>
+
+    <section class="dashboard-section task-section" id="tasks">
+      <div class="section-titlebar">
+        <div class="section-index">02</div>
+        <div>
+          <p class="section-kicker">Goals & Tasks</p>
+          <h2>本周与上周目标任务</h2>
+          <p>中间区域聚焦目标定义、任务进展和仍需跟进事项，区分内容运营与产品运营两条线。</p>
+        </div>
+      </div>
+
+      <section class="grid two-col target-grid">
+        <article class="card target-card last-week">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">Last Week Goal</p>
+              <h2>上周目标</h2>
+            </div>
+            <span class="status ok">复盘</span>
+          </div>
+          <div class="goal-block">
+            <h3>内容运营目标</h3>
+            <p>所有内容模板 SOP 完成，形成持续内容发送流程。</p>
+          </div>
+          <div class="goal-block">
+            <h3>产品运营目标</h3>
+            <p>优化产品核心 P0 Bug，解决数据尤其是新闻数据不全的问题，解决用户核心路径卡点。</p>
+          </div>
+        </article>
+
+        <article class="card target-card this-week">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">This Week Goal</p>
+              <h2>本周目标</h2>
+            </div>
+            <span class="status core">重点推进</span>
+          </div>
+          <div class="goal-block">
+            <h3>内容运营目标</h3>
+            <p>参考 Lareina 制定运营全流程 SOP，完成执行闭环；完成运营埋点，形成完整 Dashboard；新用户新增 100%+。</p>
+          </div>
+          <div class="goal-block">
+            <h3>产品运营目标</h3>
+            <p>提升 News / Event 匹配效果和 Evidence 缺失问题，让用户在“看到信息 → 判断价值 → 匹配市场 → 做出交易决策”的核心场景中有显著提升，并产生明确下单冲动；下单链接点击率明显提升。</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid two-col">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">上周任务</p>
+              <h2>重点目标进展</h2>
+            </div>
+            <span class="status ok">多项已完成</span>
+          </div>
+          <div class="task-list">
+            <div class="task done"><span>运营分享卡片 3 个上线</span><b>已完成</b></div>
+            <div class="task done"><span>P0 原始新闻源覆盖度 30%-50% 提升至约 80%</span><b>已完成</b></div>
+            <div class="task progress"><span>5 月数据需求和验收标准</span><b>80%</b></div>
+            <div class="task progress"><span>新闻 - Polymarket 关联质量优化</span><b>调试中</b></div>
+            <div class="task progress"><span>新闻 - Event 聚合质量优化</span><b>调试中</b></div>
+            <div class="task done"><span>新闻图片效果升级为 Image 2.0，并优化蒙版效果</span><b>已完成</b></div>
+            <div class="task done"><span>Polymarket P0 Bug / 反馈项优化</span><b>已完成</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">昨日跟进</p>
+              <h2>未完成工作推进情况</h2>
+            </div>
+            <span class="status warn">需持续跟进</span>
+          </div>
+          <div class="task-list">
+            <div class="task done"><span>Oliver 验收问题 / Bug 修复，完成 3 位用户下单验证</span><b>阶段完成</b></div>
+            <div class="task done"><span>竞品 List</span><b>已完成</b></div>
+            <div class="task progress"><span>Market 匹配优化，代码对接、逻辑梳理、本地监控流</span><b>推进中</b></div>
+            <div class="task progress"><span>数据埋点需求对接和排期，预计周二前 MVP 落地</span><b>开发中</b></div>
+            <div class="task wait"><span>数据质量看板</span><b>数据组推进</b></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid two-col" id="next-week">
+        <article class="card plan-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">Next Week</p>
+              <h2>产品运营计划</h2>
+            </div>
+          </div>
+          <ol class="number-list">
+            <li>跟进 MVP 埋点开发，确保周二前落地。</li>
+            <li>完善 5 月数据需求和验收标准。</li>
+            <li>持续优化 News / Event / Market 关联匹配效果。</li>
+            <li>跟进历史用户资金问题处理方案。</li>
+            <li>持续检查 P0 数据源质量。</li>
+            <li>推进数据质量看板搭建。</li>
+          </ol>
+        </article>
+
+        <article class="card plan-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">Next Week</p>
+              <h2>内容运营计划</h2>
+            </div>
+          </div>
+          <ol class="number-list">
+            <li>持续发布热点时事内容。</li>
+            <li>继续在 KOL、官推评论区互动。</li>
+            <li>提升机器人回复模板质量，持续优化回复效果，直接提升互动转化效率。</li>
+            <li>沉淀高质量推文模板。</li>
+            <li>继续拓展 Telegram、Discord 等外部社群。</li>
+            <li>建立 Twitter、YouTube、Reddit、新闻媒体、KOL 信息源池。</li>
+            <li>小范围测试 TikTok / X 视频内容。</li>
+          </ol>
+        </article>
+      </section>
+    </section>
+
+    <section class="dashboard-section thinking-section" id="thinking">
+      <div class="section-titlebar">
+        <div class="section-index">03</div>
+        <div>
+          <p class="section-kicker">Thinking & Improvements</p>
+          <h2>重点思考和改进建议</h2>
+          <p>底部区域沉淀产品方向、用户场景、运营打法和需要反思的关键建议。</p>
+        </div>
+      </div>
+
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <p class="section-kicker">Product Thinking</p>
+            <h2>产品改进思考与关键建议</h2>
+          </div>
+          <span class="status core">核心价值重构</span>
+        </div>
+        <div class="strategy-grid">
+          <div class="strategy-card">
+            <span>01</span>
+            <h3>明确核心用户路径</h3>
+            <p>看到信息 → 判断价值 → 匹配市场 → 做出交易决策。首页需要第一眼讲清楚：PredX 帮用户从信息中发现交易机会。</p>
+          </div>
+          <div class="strategy-card">
+            <span>02</span>
+            <h3>筛选有交易价值的信息</h3>
+            <p>News / Event 不能平铺所有新闻，需要识别转折性新闻、重要人物表态、KOL 深度分析、突发事件与链上异动。</p>
+          </div>
+          <div class="strategy-card">
+            <span>03</span>
+            <h3>强化交易机会推荐</h3>
+            <p>把聪明钱、内幕地址、价格异动和成熟策略展示出来，让用户感知这里不是看新闻，而是找机会。</p>
+          </div>
+          <div class="strategy-card">
+            <span>04</span>
+            <h3>区分新闻价值与交易价值</h3>
+            <p>有些新闻重要但已过最佳交易窗口；有些信息不是大新闻，却能直接影响市场价格，需要优先露出。</p>
+          </div>
+          <div class="strategy-card">
+            <span>05</span>
+            <h3>增强内容互动</h3>
+            <p>内容运营不能只发内容，还要在热门 KOL 下进行有价值评论，用观点、数据和 Market 关联提高曝光与互动质量。</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="card closing">
+      <p class="section-kicker">Summary</p>
+      <h2>汇报结论</h2>
+      <p>接下来产品和运营都应围绕“有价值信息”和“交易机会”两条主线推进：产品侧提升筛选、匹配、埋点和数据看板能力；内容侧建立信息源池、热点互动机制和高质量模板，让用户持续感受到 PredX 能更早发现机会。</p>
+    </section>
+  </main>
+</body>
+</html>
