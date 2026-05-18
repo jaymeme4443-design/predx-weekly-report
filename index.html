@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PredX 周报汇报看板</title>
+  <title>PredX 周报汇报看板 - 2026/05/18</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -11,339 +11,528 @@
     <header class="hero">
       <div>
         <p class="eyebrow">Weekly Operations Report</p>
-        <h1>PredX 产品与内容运营周报看板</h1>
-        <p class="subtitle">汇报周期：2026/05/04 - 2026/05/10 · 面向本周目标、上周复盘、关键产品思考与下周计划</p>
+        <h1>PredX 本周目标与上周关键问题复盘</h1>
+        <p class="subtitle">汇报周期：2026/05/18 - 2026/05/24 · 重点补充付费、交易、收入数据与本周推进计划</p>
       </div>
       <div class="hero-actions">
-        <button class="icon-button" type="button" title="打印 / 导出 PDF" onclick="window.print()">
-          <span>⎙</span>
-        </button>
-        <a class="button" href="#tasks">查看目标任务</a>
+        <button class="icon-button" type="button" title="打印 / 导出 PDF" onclick="window.print()">⎙</button>
+        <a class="button" href="#paid" data-open-tab="paid">查看付费数据</a>
       </div>
     </header>
 
-    <section class="dashboard-section data-section" id="data">
-      <div class="section-titlebar">
-        <div class="section-index">01</div>
-        <div>
-          <p class="section-kicker">Product Data</p>
-          <h2>产品数据展示</h2>
-          <p>围绕用户规模、访问质量、来源结构和关键埋点缺口，先判断产品当前增长与转化基础。</p>
-        </div>
-      </div>
+    <nav class="week-tabs" aria-label="按周切换汇报">
+      <button class="week-tab" type="button" data-week="week-2026-05-04">
+        <span>2026/05/04 - 05/10</span>
+        <em>上周看板</em>
+      </button>
+      <button class="week-tab active" type="button" data-week="week-2026-05-18">
+        <span>2026/05/18 - 05/24</span>
+        <em>本周计划</em>
+      </button>
+    </nav>
 
-      <section class="north-star">
-        <div class="north-copy">
-          <p class="section-kicker">核心判断</p>
-          <h2>产品不能只做新闻聚合，而要帮助用户从信息中发现交易机会。</h2>
-          <p>本周产品与运营应围绕两条主线推进：帮用户找到有交易价值的信息，帮用户发现可以赚钱的交易机会。</p>
-        </div>
-        <div class="north-metrics">
+    <section class="week-panel" id="week-2026-05-04">
+      <section class="dashboard-section data-section">
+        <div class="section-titlebar">
+          <div class="section-index">W1</div>
           <div>
-            <span>7 日活跃用户</span>
+            <p class="section-kicker">Archive Week</p>
+            <h2>2026/05/04 - 2026/05/10 周报记录</h2>
+            <p>保留上周汇报核心内容，方便和本周数据、付费、收入及任务推进进行对比。</p>
+          </div>
+        </div>
+
+        <section class="north-star">
+          <div class="north-copy">
+            <p class="section-kicker">核心判断</p>
+            <h2>产品不能只做新闻聚合，而要帮助用户从信息中发现交易机会。</h2>
+            <p>上周产品与运营围绕两条主线推进：帮用户找到有交易价值的信息，帮用户发现可以赚钱的交易机会。</p>
+          </div>
+          <div class="north-metrics">
+            <div>
+              <span>7 日活跃用户</span>
+              <strong>124</strong>
+              <em class="up">↑ 87.9%</em>
+            </div>
+            <div>
+              <span>30 日活跃用户</span>
+              <strong>187</strong>
+              <em>上周周期</em>
+            </div>
+            <div>
+              <span>平均参与时长</span>
+              <strong>5 分 15 秒</strong>
+              <em>单活跃用户</em>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid metrics-grid">
+          <article class="card metric-card accent-blue">
+            <span>活跃使用者</span>
             <strong>124</strong>
-            <em class="up">↑ 87.9%</em>
-          </div>
+            <small class="up">过去 7 天</small>
+          </article>
+          <article class="card metric-card">
+            <span>事件计数</span>
+            <strong>2,562</strong>
+            <small class="up">↑ 58.4%</small>
+          </article>
+          <article class="card metric-card">
+            <span>新使用者人数</span>
+            <strong>110</strong>
+            <small class="up">↑ 96.4%</small>
+          </article>
+          <article class="card metric-card">
+            <span>重要活动</span>
+            <strong>0</strong>
+            <small>关键交易埋点待补齐</small>
+          </article>
+        </section>
+      </section>
+
+      <section class="dashboard-section task-section">
+        <div class="section-titlebar">
+          <div class="section-index">W1</div>
           <div>
-            <span>30 日活跃用户</span>
-            <strong>187</strong>
-            <em>当前周期</em>
+            <p class="section-kicker">Goals & Tasks</p>
+            <h2>上周目标与任务复盘</h2>
+            <p>用于沉淀每周计划、完成情况和后续承接事项。</p>
           </div>
+        </div>
+        <section class="grid two-col">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Last Week Goal</p>
+                <h2>目标</h2>
+              </div>
+              <span class="status ok">复盘</span>
+            </div>
+            <div class="goal-block">
+              <h3>内容运营目标</h3>
+              <p>所有内容模板 SOP 完成，形成持续内容发送流程。</p>
+            </div>
+            <div class="goal-block">
+              <h3>产品运营目标</h3>
+              <p>优化产品核心 P0 Bug，解决新闻数据不全问题，解决用户核心路径卡点。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Progress</p>
+                <h2>重点进展</h2>
+              </div>
+              <span class="status ok">多项完成</span>
+            </div>
+            <div class="task-list">
+              <div class="task done"><span>运营分享卡片 3 个上线</span><b>已完成</b></div>
+              <div class="task done"><span>P0 原始新闻源覆盖度提升至约 80%</span><b>已完成</b></div>
+              <div class="task progress"><span>News / Event / Market 关联匹配效果优化</span><b>推进中</b></div>
+              <div class="task progress"><span>数据埋点与 Dashboard</span><b>排期中</b></div>
+              <div class="task done"><span>新闻图片升级 Image 2.0</span><b>已完成</b></div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <section class="week-panel active" id="week-2026-05-18">
+    <nav class="tabs" aria-label="周报页面切换">
+      <button class="tab active" type="button" data-tab="overview">数据总览</button>
+      <button class="tab" type="button" data-tab="last-week">上周复盘</button>
+      <button class="tab" type="button" data-tab="this-week">本周目标</button>
+      <button class="tab" type="button" data-tab="paid">付费与收入</button>
+    </nav>
+
+    <section class="tab-panel active" id="overview">
+      <section class="dashboard-section data-section">
+        <div class="section-titlebar">
+          <div class="section-index">01</div>
           <div>
+            <p class="section-kicker">Product Data</p>
+            <h2>本周产品数据总览</h2>
+            <p>过去 28 天产品数据较上周明显提升，本周新增重点是交易与收入数据的闭环观察。</p>
+          </div>
+        </div>
+
+        <section class="north-star">
+          <div class="north-copy">
+            <p class="section-kicker">核心判断</p>
+            <h2>用户增长进入新阶段，本周要验证“数据增长”能否转化为“付费与交易增长”。</h2>
+            <p>上周重点是修核心路径和信息价值，本周重点是把付费提成、通知、首页、分享和高频交易用户运营方案落地。</p>
+          </div>
+          <div class="north-metrics">
+            <div>
+              <span>活跃使用者</span>
+              <strong>306</strong>
+              <em class="up">较上周 187 ↑ 63.6%</em>
+            </div>
+            <div>
+              <span>新使用者人数</span>
+              <strong>307</strong>
+              <em class="up">较上周 188 ↑ 63.3%</em>
+            </div>
+            <div>
+              <span>事件计数</span>
+              <strong>10,228</strong>
+              <em class="up">较上周 2,562 ↑ 299.2%</em>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid metrics-grid">
+          <article class="card metric-card accent-blue">
+            <span>活跃使用者</span>
+            <strong>306</strong>
+            <small class="up">上周 187 · ↑ 63.6%</small>
+          </article>
+          <article class="card metric-card">
+            <span>新使用者人数</span>
+            <strong>307</strong>
+            <small class="up">上周 188 · ↑ 63.3%</small>
+          </article>
+          <article class="card metric-card">
             <span>平均参与时长</span>
-            <strong>5 分 15 秒</strong>
-            <em>单活跃用户</em>
-          </div>
-        </div>
-      </section>
+            <strong>5 分 26 秒</strong>
+            <small class="up">上周 5 分 15 秒 · ↑ 3.5%</small>
+          </article>
+          <article class="card metric-card">
+            <span>事件计数</span>
+            <strong>1 万+</strong>
+            <small class="up">10,228 · 较上周约 4 倍</small>
+          </article>
+        </section>
 
-      <section class="grid metrics-grid" aria-label="产品数据">
-        <article class="card metric-card accent-blue">
-          <span>活跃使用者</span>
-          <strong>124</strong>
-          <small class="up">↑ 87.9% · 过去 7 天</small>
-        </article>
-        <article class="card metric-card">
-          <span>事件计数</span>
-          <strong>2,562</strong>
-          <small class="up">↑ 58.4% · 过去 7 天</small>
-        </article>
-        <article class="card metric-card">
-          <span>新使用者人数</span>
-          <strong>110</strong>
-          <small class="up">↑ 96.4% · 过去 7 天</small>
-        </article>
-        <article class="card metric-card">
-          <span>重要活动</span>
-          <strong>0</strong>
-          <small>暂无 GA 标记事件</small>
-        </article>
-      </section>
-
-      <section class="grid two-col">
-        <article class="card chart-card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">Trend</p>
-              <h2>用户增长趋势</h2>
+        <section class="grid two-col">
+          <article class="card chart-card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Trend</p>
+                <h2>新用户增长趋势</h2>
+              </div>
+              <span class="status ok">峰值接近 40 / 日</span>
             </div>
-            <span class="status ok">持续增长</span>
-          </div>
-          <svg class="line-chart" viewBox="0 0 720 300" role="img" aria-label="30日与7日活跃用户趋势">
-            <line x1="56" y1="242" x2="680" y2="242" />
-            <line x1="56" y1="188" x2="680" y2="188" />
-            <line x1="56" y1="134" x2="680" y2="134" />
-            <line x1="56" y1="80" x2="680" y2="80" />
-            <polyline class="line blue" points="58,236 170,236 240,230 300,176 350,170 438,168 516,160 594,70 662,58" />
-            <polyline class="line green" points="58,236 170,236 240,218 300,176 350,186 438,178 516,196 594,112 662,92" />
-            <polyline class="line orange" points="58,236 170,236 240,218 300,178 350,238 438,232 516,226 594,142 662,214" />
-            <circle class="dot blue-fill" cx="662" cy="58" r="7" />
-            <circle class="dot green-fill" cx="662" cy="92" r="7" />
-            <circle class="dot orange-fill" cx="662" cy="214" r="7" />
-            <text x="52" y="272">4/13</text>
-            <text x="278" y="272">4/26</text>
-            <text x="492" y="272">5/03</text>
-            <text x="644" y="272">5/10</text>
-            <text x="690" y="62">187</text>
-            <text x="690" y="96">124</text>
-            <text x="690" y="218">9</text>
-          </svg>
-          <div class="legend">
-            <span><i class="blue-fill"></i>30 日活跃 187</span>
-            <span><i class="green-fill"></i>7 日活跃 124</span>
-            <span><i class="orange-fill"></i>1 日活跃 9</span>
-          </div>
-        </article>
-
-        <article class="card chart-card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">Acquisition</p>
-              <h2>新用户主要来源</h2>
+            <svg class="line-chart" viewBox="0 0 720 300" role="img" aria-label="过去28天新用户趋势">
+              <line x1="50" y1="250" x2="680" y2="250" />
+              <line x1="50" y1="198" x2="680" y2="198" />
+              <line x1="50" y1="146" x2="680" y2="146" />
+              <line x1="50" y1="94" x2="680" y2="94" />
+              <line x1="50" y1="42" x2="680" y2="42" />
+              <polyline class="line blue" points="52,244 78,238 104,244 130,210 156,150 182,244 208,244 234,222 260,218 286,92 312,142 338,230 364,236 390,230 416,244 442,224 468,84 494,92 520,72 546,116 572,210 598,42 624,82 650,164 676,222 704,236" />
+              <circle class="dot blue-fill" cx="598" cy="42" r="7" />
+              <text x="50" y="278">4/20</text>
+              <text x="318" y="278">5/01</text>
+              <text x="552" y="278">5/11</text>
+              <text x="674" y="278">5/17</text>
+              <text x="690" y="48">40</text>
+              <text x="690" y="100">30</text>
+              <text x="690" y="152">20</text>
+              <text x="690" y="204">10</text>
+              <text x="690" y="256">0</text>
+            </svg>
+            <div class="legend">
+              <span><i class="blue-fill"></i>新用户 307</span>
+              <span><i class="green-fill"></i>活跃用户 306</span>
+              <span><i class="orange-fill"></i>回访者 53</span>
             </div>
-            <span class="status warn">Direct 占比高</span>
-          </div>
-          <div class="bar-list">
-            <div class="bar-row"><span>Direct</span><b style="width:78%">157</b></div>
-            <div class="bar-row"><span>Organic Social</span><b style="width:12%">25</b></div>
-            <div class="bar-row"><span>Organic Search</span><b style="width:2%">3</b></div>
-            <div class="bar-row"><span>Referral</span><b style="width:2%">3</b></div>
-          </div>
-          <div class="insight-list compact">
-            <p><strong>提示：</strong>直接访问占比高，说明社媒、搜索与外部社区承接链路仍有提升空间。</p>
-          </div>
-        </article>
-      </section>
+          </article>
 
-      <section class="grid three-col">
-        <article class="card list-card">
-          <h2>页面与事件</h2>
-          <dl class="rank-list">
-            <div><dt>PredX 页面浏览</dt><dd>2,428</dd></div>
-            <div><dt>404 页面</dt><dd>4</dd></div>
-            <div><dt>page_view</dt><dd>2,454</dd></div>
-            <div><dt>user_engagement</dt><dd>1,050</dd></div>
-            <div><dt>scroll</dt><dd>541</dd></div>
-            <div><dt>session_start</dt><dd>469</dd></div>
-          </dl>
-        </article>
-        <article class="card list-card">
-          <h2>地域与留存</h2>
-          <dl class="rank-list">
-            <div><dt>United States</dt><dd>97</dd></div>
-            <div><dt>7 日活跃</dt><dd>124</dd></div>
-            <div><dt>30 日活跃</dt><dd>187</dd></div>
-            <div><dt>新用户</dt><dd>188</dd></div>
-          </dl>
-        </article>
-        <article class="card list-card">
-          <h2>数据解读</h2>
-          <ul class="check-list">
-            <li>新增用户与活跃用户同步提升，本周增长势能较明显。</li>
-            <li>来源结构集中在 Direct，需要继续强化内容分发和外部社区入口。</li>
-            <li>当前重要活动为 0，说明关键交易行为埋点仍需尽快落地。</li>
-          </ul>
-        </article>
+          <article class="card chart-card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Top Pages</p>
+                <h2>关键页面与用户行为</h2>
+              </div>
+              <span class="status core">高价值路径</span>
+            </div>
+            <dl class="rank-list strong-list">
+              <div><dt>/events</dt><dd>浏览 1,484 · 活跃 298 · 事件 3,274</dd></div>
+              <div><dt>/news</dt><dd>浏览 698 · 活跃 42 · 平均 9 分 06 秒</dd></div>
+              <div><dt>/market</dt><dd>浏览 416 · 活跃 61 · 事件 859</dd></div>
+              <div><dt>/signal</dt><dd>浏览 266 · 活跃 44 · 事件 478</dd></div>
+              <div><dt>/positions</dt><dd>浏览 106 · 活跃 9 · 平均 9 分 04 秒</dd></div>
+            </dl>
+            <div class="insight-list compact">
+              <p><strong>判断：</strong>/events 是当前最大入口，/news 和 /positions 参与时长高，本周应围绕这些路径承接交易与付费转化。</p>
+            </div>
+          </article>
+        </section>
       </section>
     </section>
 
-    <section class="dashboard-section task-section" id="tasks">
-      <div class="section-titlebar">
-        <div class="section-index">02</div>
-        <div>
-          <p class="section-kicker">Goals & Tasks</p>
-          <h2>本周与上周目标任务</h2>
-          <p>中间区域聚焦目标定义、任务进展和仍需跟进事项，区分内容运营与产品运营两条线。</p>
-        </div>
-      </div>
-
-      <section class="grid two-col target-grid">
-        <article class="card target-card last-week">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">Last Week Goal</p>
-              <h2>上周目标</h2>
-            </div>
-            <span class="status ok">复盘</span>
-          </div>
-          <div class="goal-block">
-            <h3>内容运营目标</h3>
-            <p>所有内容模板 SOP 完成，形成持续内容发送流程。</p>
-          </div>
-          <div class="goal-block">
-            <h3>产品运营目标</h3>
-            <p>优化产品核心 P0 Bug，解决数据尤其是新闻数据不全的问题，解决用户核心路径卡点。</p>
-          </div>
-        </article>
-
-        <article class="card target-card this-week">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">This Week Goal</p>
-              <h2>本周目标</h2>
-            </div>
-            <span class="status core">重点推进</span>
-          </div>
-          <div class="goal-block">
-            <h3>内容运营目标</h3>
-            <p>参考 Lareina 制定运营全流程 SOP，完成执行闭环；完成运营埋点，形成完整 Dashboard；新用户新增 100%+。</p>
-          </div>
-          <div class="goal-block">
-            <h3>产品运营目标</h3>
-            <p>提升 News / Event 匹配效果和 Evidence 缺失问题，让用户在“看到信息 → 判断价值 → 匹配市场 → 做出交易决策”的核心场景中有显著提升，并产生明确下单冲动；下单链接点击率明显提升。</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="grid two-col">
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">上周任务</p>
-              <h2>重点目标进展</h2>
-            </div>
-            <span class="status ok">多项已完成</span>
-          </div>
-          <div class="task-list">
-            <div class="task done"><span>运营分享卡片 3 个上线</span><b>已完成</b></div>
-            <div class="task done"><span>P0 原始新闻源覆盖度 30%-50% 提升至约 80%</span><b>已完成</b></div>
-            <div class="task progress"><span>5 月数据需求和验收标准</span><b>80%</b></div>
-            <div class="task progress"><span>新闻 - Polymarket 关联质量优化</span><b>调试中</b></div>
-            <div class="task progress"><span>新闻 - Event 聚合质量优化</span><b>调试中</b></div>
-            <div class="task done"><span>新闻图片效果升级为 Image 2.0，并优化蒙版效果</span><b>已完成</b></div>
-            <div class="task done"><span>Polymarket P0 Bug / 反馈项优化</span><b>已完成</b></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">昨日跟进</p>
-              <h2>未完成工作推进情况</h2>
-            </div>
-            <span class="status warn">需持续跟进</span>
-          </div>
-          <div class="task-list">
-            <div class="task done"><span>Oliver 验收问题 / Bug 修复，完成 3 位用户下单验证</span><b>阶段完成</b></div>
-            <div class="task done"><span>竞品 List</span><b>已完成</b></div>
-            <div class="task progress"><span>Market 匹配优化，代码对接、逻辑梳理、本地监控流</span><b>推进中</b></div>
-            <div class="task progress"><span>数据埋点需求对接和排期，预计周二前 MVP 落地</span><b>开发中</b></div>
-            <div class="task wait"><span>数据质量看板</span><b>数据组推进</b></div>
-          </div>
-        </article>
-      </section>
-
-      <section class="grid two-col" id="next-week">
-        <article class="card plan-card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">Next Week</p>
-              <h2>产品运营计划</h2>
-            </div>
-          </div>
-          <ol class="number-list">
-            <li>跟进 MVP 埋点开发，确保周二前落地。</li>
-            <li>完善 5 月数据需求和验收标准。</li>
-            <li>持续优化 News / Event / Market 关联匹配效果。</li>
-            <li>跟进历史用户资金问题处理方案。</li>
-            <li>持续检查 P0 数据源质量。</li>
-            <li>推进数据质量看板搭建。</li>
-          </ol>
-        </article>
-
-        <article class="card plan-card">
-          <div class="card-head">
-            <div>
-              <p class="section-kicker">Next Week</p>
-              <h2>内容运营计划</h2>
-            </div>
-          </div>
-          <ol class="number-list">
-            <li>持续发布热点时事内容。</li>
-            <li>继续在 KOL、官推评论区互动。</li>
-            <li>提升机器人回复模板质量，持续优化回复效果，直接提升互动转化效率。</li>
-            <li>沉淀高质量推文模板。</li>
-            <li>继续拓展 Telegram、Discord 等外部社群。</li>
-            <li>建立 Twitter、YouTube、Reddit、新闻媒体、KOL 信息源池。</li>
-            <li>小范围测试 TikTok / X 视频内容。</li>
-          </ol>
-        </article>
-      </section>
-    </section>
-
-    <section class="dashboard-section thinking-section" id="thinking">
-      <div class="section-titlebar">
-        <div class="section-index">03</div>
-        <div>
-          <p class="section-kicker">Thinking & Improvements</p>
-          <h2>重点思考和改进建议</h2>
-          <p>底部区域沉淀产品方向、用户场景、运营打法和需要反思的关键建议。</p>
-        </div>
-      </div>
-
-      <section class="card">
-        <div class="card-head">
+    <section class="tab-panel" id="last-week">
+      <section class="dashboard-section task-section">
+        <div class="section-titlebar">
+          <div class="section-index">02</div>
           <div>
-            <p class="section-kicker">Product Thinking</p>
-            <h2>产品改进思考与关键建议</h2>
-          </div>
-          <span class="status core">核心价值重构</span>
-        </div>
-        <div class="strategy-grid">
-          <div class="strategy-card">
-            <span>01</span>
-            <h3>明确核心用户路径</h3>
-            <p>看到信息 → 判断价值 → 匹配市场 → 做出交易决策。首页需要第一眼讲清楚：PredX 帮用户从信息中发现交易机会。</p>
-          </div>
-          <div class="strategy-card">
-            <span>02</span>
-            <h3>筛选有交易价值的信息</h3>
-            <p>News / Event 不能平铺所有新闻，需要识别转折性新闻、重要人物表态、KOL 深度分析、突发事件与链上异动。</p>
-          </div>
-          <div class="strategy-card">
-            <span>03</span>
-            <h3>强化交易机会推荐</h3>
-            <p>把聪明钱、内幕地址、价格异动和成熟策略展示出来，让用户感知这里不是看新闻，而是找机会。</p>
-          </div>
-          <div class="strategy-card">
-            <span>04</span>
-            <h3>区分新闻价值与交易价值</h3>
-            <p>有些新闻重要但已过最佳交易窗口；有些信息不是大新闻，却能直接影响市场价格，需要优先露出。</p>
-          </div>
-          <div class="strategy-card">
-            <span>05</span>
-            <h3>增强内容互动</h3>
-            <p>内容运营不能只发内容，还要在热门 KOL 下进行有价值评论，用观点、数据和 Market 关联提高曝光与互动质量。</p>
+            <p class="section-kicker">Last Week Review</p>
+            <h2>上周关键问题回答与任务复盘</h2>
+            <p>上周已经从“基础问题修复”进入到“验证用户价值与转化路径”的阶段。</p>
           </div>
         </div>
+        <section class="grid two-col">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Product</p>
+                <h2>产品运营进展</h2>
+              </div>
+              <span class="status ok">阶段完成</span>
+            </div>
+            <div class="task-list">
+              <div class="task done"><span>用户核心场景路径运营闭环 V1.0 梳理</span><b>已完成</b></div>
+              <div class="task done"><span>News 匹配与筛选优化 V1.0，新代码完成数据库历史对比</span><b>已完成</b></div>
+              <div class="task done"><span>Event 聚合优化方案讨论</span><b>已完成</b></div>
+              <div class="task done"><span>付费转化埋点闭环推进</span><b>已完成</b></div>
+              <div class="task done"><span>首次加载速度从约 5s 优化至约 1.5s</span><b>阶段完成</b></div>
+              <div class="task done"><span>付费抽成官方 Key 申请材料准备：申请表格、申请邮件、介绍演示文档</span><b>已完成</b></div>
+              <div class="task done"><span>多语言支持扩展上线，并新增支持葡萄牙语</span><b>已完成</b></div>
+              <div class="task done"><span>Evidence / Event 聚合质量优化方案和报告输出</span><b>已完成</b></div>
+              <div class="task done"><span>通知提醒方案 V1.0</span><b>已完成</b></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Content</p>
+                <h2>内容运营进展</h2>
+              </div>
+              <span class="status ok">效果提升</span>
+            </div>
+            <div class="task-list">
+              <div class="task done"><span>每日运营内容发送，保持热点内容输出节奏</span><b>已完成</b></div>
+              <div class="task progress"><span>机器人回复模板优化，提升观点密度和 Market 关联</span><b>80%</b></div>
+              <div class="task done"><span>热门 KOL 价值评论互动</span><b>已完成</b></div>
+              <div class="task done"><span>内容模板优化后，Twitter 内容观看量翻倍</span><b>正向</b></div>
+              <div class="task done"><span>日活从 188 上升到 220，整体数据明显提升</span><b>正向</b></div>
+              <div class="task progress"><span>Twitter 运营机器人互动优化 V2.0，需补充两个分享模板并合开发对接需求</span><b>80%</b></div>
+              <div class="task done"><span>法币入金通道方案完成，并邮件推动合作方评估审核</span><b>已完成</b></div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <section class="tab-panel" id="this-week">
+      <section class="dashboard-section plan-section">
+        <div class="section-titlebar">
+          <div class="section-index">03</div>
+          <div>
+            <p class="section-kicker">This Week Goals</p>
+            <h2>本周目标与推进计划</h2>
+            <p>本周目标围绕付费落地、数据质量、通知系统、首页优化、分享方案和高频交易用户增长展开。</p>
+          </div>
+        </div>
+        <section class="grid two-col target-grid">
+          <article class="card target-card this-week">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Product Goals</p>
+                <h2>产品运营目标</h2>
+              </div>
+              <span class="status core">6 项重点</span>
+            </div>
+            <ol class="number-list">
+              <li>推动付费提成官方审批和开发落地。</li>
+              <li>和数据 PM 制定数据需求细节和执行计划：包括 Event / News 上线、数据及衍生需求梳理、质量监控与验收。</li>
+              <li>梳理 YouTube / Twitter 监控 List 和监控逻辑，新增数据提升决策信息价值。</li>
+              <li>推动通知系统开发落地。</li>
+              <li>推动 Homepage 优化落地。</li>
+              <li>优化列表分享产品方案。</li>
+              <li>梳理针对高频 / 高交易量用户的产品和运营方案，提升交易量。</li>
+            </ol>
+          </article>
+
+          <article class="card target-card last-week">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Operation Goals</p>
+                <h2>内容运营目标</h2>
+              </div>
+              <span class="status ok">增长目标</span>
+            </div>
+            <div class="goal-block">
+              <h3>运营工作流</h3>
+              <p>完成运营热点模板工作流执行与优化，提升产品热度，推动互动模板上线。</p>
+            </div>
+            <div class="goal-block">
+              <h3>用户增长</h3>
+              <p>用户数据增长翻倍，目标达到日均新增 100、总新增 1,000。</p>
+            </div>
+            <div class="goal-block">
+              <h3>付费与交易</h3>
+              <p>推动付费用户和交易量提升，交易 / 收入目标达到 5,000U+。</p>
+            </div>
+          </article>
+        </section>
+        <section class="grid two-col">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Inserted Tasks</p>
+                <h2>上周五新增任务承接</h2>
+              </div>
+              <span class="status ok">已补入</span>
+            </div>
+            <div class="task-list">
+              <div class="task done"><span>付费抽成官方 Key 申请材料准备，预计下周通过后进入开发</span><b>已完成</b></div>
+              <div class="task done"><span>多语言支持扩展已上线，新增支持葡萄牙语</span><b>已完成</b></div>
+              <div class="task done"><span>Evidence / Event 聚合质量优化完成方案和报告，本周上线</span><b>已完成</b></div>
+              <div class="task done"><span>通知提醒方案 V1.0</span><b>已完成</b></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Carry Over</p>
+                <h2>本周遗留与周末处理</h2>
+              </div>
+              <span class="status warn">继续推进</span>
+            </div>
+            <div class="task-list">
+              <div class="task progress"><span>Twitter 运营机器人互动优化 V2.0：补充两个分享模板，并合开发对接需求</span><b>80%</b></div>
+              <div class="task progress"><span>邀请裂变方案：本周开始</span><b>启动</b></div>
+              <div class="task done"><span>法币入金通道方案：已完成，并邮件推动合作方评估审核</span><b>已完成</b></div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <section class="tab-panel" id="paid">
+      <section class="dashboard-section paid-section">
+        <div class="section-titlebar">
+          <div class="section-index">04</div>
+          <div>
+            <p class="section-kicker">Revenue & Trading</p>
+            <h2>付费、交易与收入情况说明</h2>
+            <p>本周新增付费数据视角，用于回答数据增长是否能转化为付费和交易增长。</p>
+          </div>
+        </div>
+        <section class="grid metrics-grid">
+          <article class="card metric-card accent-blue">
+            <span>Purchase 事件</span>
+            <strong>6</strong>
+            <small class="up">上周 0 · 新增闭环信号</small>
+          </article>
+          <article class="card metric-card">
+            <span>购买用户</span>
+            <strong>2</strong>
+            <small>每位活跃用户事件数 3</small>
+          </article>
+          <article class="card metric-card">
+            <span>购买收益</span>
+            <strong>$85.00</strong>
+            <small class="up">上周 $0 · 净新增</small>
+          </article>
+          <article class="card metric-card">
+            <span>本周交易 / 收入目标</span>
+            <strong>5,000U+</strong>
+            <small>当前完成约 1.7%</small>
+          </article>
+        </section>
+
+        <section class="grid two-col">
+          <article class="card chart-card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Purchase</p>
+                <h2>购买事件趋势</h2>
+              </div>
+              <span class="status warn">需放大</span>
+            </div>
+            <svg class="line-chart" viewBox="0 0 720 300" role="img" aria-label="purchase事件趋势">
+              <line x1="55" y1="248" x2="660" y2="248" />
+              <line x1="55" y1="198" x2="660" y2="198" />
+              <line x1="55" y1="148" x2="660" y2="148" />
+              <line x1="55" y1="98" x2="660" y2="98" />
+              <polyline class="line orange" points="60,248 160,248 260,248 360,248 460,248 560,48 585,248 650,248" />
+              <circle class="dot orange-fill" cx="560" cy="48" r="7" />
+              <text x="58" y="275">4/20</text>
+              <text x="250" y="275">5/03</text>
+              <text x="450" y="275">5/10</text>
+              <text x="638" y="275">5/17</text>
+              <text x="675" y="52">5</text>
+              <text x="675" y="102">4</text>
+              <text x="675" y="152">3</text>
+              <text x="675" y="202">2</text>
+              <text x="675" y="252">0</text>
+            </svg>
+            <div class="legend">
+              <span><i class="orange-fill"></i>Purchase 事件 6</span>
+              <span><i class="green-fill"></i>购买收益 $85.00</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">Action</p>
+                <h2>本周付费推进重点</h2>
+              </div>
+              <span class="status core">闭环验证</span>
+            </div>
+            <div class="task-list">
+              <div class="task progress"><span>推动付费提成官方审批，官方 Key 申请材料已完成，预计下周通过后进入开发</span><b>推进中</b></div>
+              <div class="task progress"><span>推动开发落地付费提成链路，补齐购买、交易、收入埋点</span><b>本周</b></div>
+              <div class="task progress"><span>围绕高频 / 高交易量用户设计激励、通知和运营触达方案</span><b>本周</b></div>
+              <div class="task progress"><span>将通知系统、Homepage、列表分享和内容热点模板共同导向交易点击</span><b>本周</b></div>
+            </div>
+          </article>
+        </section>
       </section>
     </section>
 
     <section class="card closing">
       <p class="section-kicker">Summary</p>
-      <h2>汇报结论</h2>
-      <p>接下来产品和运营都应围绕“有价值信息”和“交易机会”两条主线推进：产品侧提升筛选、匹配、埋点和数据看板能力；内容侧建立信息源池、热点互动机制和高质量模板，让用户持续感受到 PredX 能更早发现机会。</p>
+      <h2>本周汇报结论</h2>
+      <p>上周数据增长已经验证产品和内容方向有正向效果，本周核心是把增长导向付费与交易：完成付费提成审批和开发落地，补齐数据需求和质量验收，推动通知、首页、分享和高频交易用户方案上线，让用户增长、信息价值和交易收入形成闭环。</p>
+    </section>
     </section>
   </main>
+
+  <script>
+    const weekTabs = document.querySelectorAll('.week-tab');
+    const weekPanels = document.querySelectorAll('.week-panel');
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    weekTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.week;
+        weekTabs.forEach((item) => item.classList.toggle('active', item === tab));
+        weekPanels.forEach((panel) => panel.classList.toggle('active', panel.id === target));
+        window.history.replaceState(null, '', '#' + target);
+      });
+    });
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        tabs.forEach((item) => item.classList.toggle('active', item === tab));
+        panels.forEach((panel) => panel.classList.toggle('active', panel.id === target));
+        window.history.replaceState(null, '', '#' + target);
+      });
+    });
+    document.querySelectorAll('[data-open-tab]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        const target = link.dataset.openTab;
+        const tab = document.querySelector(`.tab[data-tab="${target}"]`);
+        const currentWeek = document.querySelector('.week-tab[data-week="week-2026-05-18"]');
+        if (currentWeek) currentWeek.click();
+        if (tab) tab.click();
+      });
+    });
+    const initial = window.location.hash.replace('#', '');
+    if (initial) {
+      const weekMatch = document.querySelector(`.week-tab[data-week="${initial}"]`);
+      const match = document.querySelector(`.tab[data-tab="${initial}"]`);
+      if (weekMatch) weekMatch.click();
+      if (match) match.click();
+    }
+  </script>
 </body>
 </html>
